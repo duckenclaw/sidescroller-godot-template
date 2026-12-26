@@ -1,3 +1,11 @@
+<!-- brand:top -->
+![Sidescroller Template: Start your platformer here.](.github/banner.png)
+
+![Godot 4.8](https://img.shields.io/badge/Godot-4.8-009b4c?labelColor=2e2e2e&logo=godotengine&logoColor=white) ![language GDScript](https://img.shields.io/badge/language-GDScript-009b4c?labelColor=2e2e2e) ![license MIT](https://img.shields.io/badge/license-MIT-009b4c?labelColor=2e2e2e)
+
+**[Portfolio](https://sen.duckenclaw.eu/portfolio/godot-game-kit)**
+<!-- /brand:top -->
+
 # Sidescroller Godot Template
 
 A 2D sidescroller starter for **Godot 4**, built on the shared
@@ -89,3 +97,11 @@ godot --headless --path . --script tests/test_platformer.gd   # expects RESULT: 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<!-- brand:end -->
+---
+
+<a href="https://sen.duckenclaw.eu"><img src=".github/duckclaw-icon.png" width="40" alt="DuckenClaw"></a>
+
+Made by [DuckenClaw](https://sen.duckenclaw.eu), game developer and designer. More projects in my [portfolio](https://sen.duckenclaw.eu/portfolio).
+<!-- /brand:end -->
